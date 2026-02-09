@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f3e5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .login-container {
+            background-color: #ffffff;
+            width: 320px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(156, 39, 176, 0.15);
+            text-align: center;
+            border: 1px solid #e1bee7;
+        }
+        
+        .logo {
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, #9c27b0, #7b1fa2);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+            font-size: 26px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(156, 39, 176, 0.4);
+        }
+        
+        h2 {
+            color: #4a148c;
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+        
+        .input-group {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #7b1fa2;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1.5px solid #d1c4e9;
+            border-radius: 10px;
+            box-sizing: border-box;
+            outline: none;
+            transition: 0.3s ease;
+        }
+        
+        input:focus {
+            border-color: #9c27b0;
+            box-shadow: 0 0 8px rgba(156, 39, 176, 0.1);
+        }
+        
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #9c27b0;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+        
+        .login-btn:hover {
+            background-color: #7b1fa2;
+            transform: translateY(-2px);
+        }
+        
+        .footer-links {
+            margin-top: 25px;
+            font-size: 13px;
+        }
+        
+        .footer-links a {
+            color: #9c27b0;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+            color: rgb(67, 140, 171);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="logo"> &lt;/&gt;</div>
+
+        <h2>Welcome Back!</h2>
+
+        <form action="#">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder=" username" required autofocus>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder=" password" required maxlength="20">
+            </div>
+            <div class="input-group">
+                <label for="Email">Email</label>
+                <input type="email" id="Email" placeholder="Enter email" required value="@gmail.com">
+            </div>
+
+            <a href="welcome.html">
+                <button type="button" class="login-btn">Login</button>
+            </a>
+
+        </form>
+
+        <div class="footer-links">
+            <a href="#">Forgot Password?</a>
+            <span style="color: #ccc;"> | </span>
+            <a href="#">Sign up</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
